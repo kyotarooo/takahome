@@ -1,0 +1,19 @@
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+libc.so.6          00000E11A2845330  Unknown               Unknown  Unknown
+pw.x               0000000000D53C55  init_us_2_acc_            153  init_us_2_acc.f90
+pw.x               00000000004A884A  uspp_init_mp_init          54  init_us_2.f90
+pw.x               00000000006A6F65  c_bands_                  109  c_bands.f90
+pw.x               000000000040EC18  electrons_scf_            689  electrons.f90
+pw.x               000000000040BCB3  electrons_                182  electrons.f90
+pw.x               00000000005ABDE2  run_pwscf_                189  run_pwscf.f90
+pw.x               0000000000408F13  MAIN__                     85  pwscf.f90
+pw.x               0000000000408D7D  Unknown               Unknown  Unknown
+libc.so.6          00000E11A282A1CA  Unknown               Unknown  Unknown
+libc.so.6          00000E11A282A28B  __libc_start_main     Unknown  Unknown
+pw.x               0000000000408C95  Unknown               Unknown  Unknown
+forrtl: severe (174): SIGSEGV, segmentation fault occurred
+Image              PC                Routine            Line        Source             
+libc.so.6          00000E11A2845330  Unknown               Unknown  Unknown
+
+Stack trace terminated abnormally.

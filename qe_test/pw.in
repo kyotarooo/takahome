@@ -1,0 +1,41 @@
+&control
+    calculation = 'vc-relax',
+    restart_mode = 'from_scratch',
+    prefix = 'SiC',
+    pseudo_dir = '/home/kyou/q-e/pseudo/pslibrary.1.0.0',
+    outdir = './out'
+/
+&system
+    ibrav = 2,         
+    celldm(1) = 4.35,  
+    nat = 2,
+    ntyp = 2,
+    ecutwfc = 50,    
+    ecutrho = 400
+/
+&electrons
+    conv_thr = 1.0d-8,
+    mixing_beta = 0.3,
+/
+&ions
+    ion_dynamics = 'bfgs',
+/
+&cell
+    cell_dynamics = 'bfgs',
+    press_conv_thr = 0.5,  
+/
+
+ATOMIC_SPECIES
+ Si  28.0855  Si.pbe-nl-kjpaw_psl.1.0.0.UPF
+ C   12.0107  C.pbe-n-kjpaw_psl.1.0.0.UPF
+
+ATOMIC_POSITIONS crystal !クリスタルは正規化座標
+ Si 0.000000 0.000000 0.000000 1 1 1 !MDの場合は必ず1
+ C  0.250000 0.250000 0.250000 1 1 1 
+
+K_POINTS automatic
+ 8 8 8 1 1 1
+
+!K_POINTS automatic
+ !8 8 8 1 1 1の三つの０は基本１１１にしとく、メッシュの作り方が違う
+ 

@@ -1,0 +1,52 @@
+# ===== Python =====
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+.env/
+
+# ===== macOS =====
+.DS_Store
+.Trash/
+**/.Trash/**
+
+# ===== VS Code =====
+.vscode/
+
+# ===== LAMMPS =====
+*.dump
+dump.*
+*.log
+log.*
+*.data
+*.out
+*.err
+
+# ===== OVITO =====
+*.png
+*.jpg
+*.vtk
+
+# ===== Quantum ESPRESSO =====
+*.save/
+*.wfc*
+*.mix*
+*.hub*
+*.paw*
+*.xml
+pwscf.save/
+
+# ===== Temporary / output =====
+tmp/
+temp/
+out/
+out_*/
+grid_stress.inp
+sic_bulk.*
+*.o
+*.d

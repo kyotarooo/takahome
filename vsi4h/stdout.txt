@@ -1,0 +1,13 @@
+Job started on IntCa02 at Wed Dec 24 08:22:56 JST 2025
+Current directory: /home/kyou/vsi4h
+Using 32 cores.
+------------------------------------------------------
+Running calculation for: qe_vsi4h_0.in
+Start time: Wed Dec 24 08:22:56 JST 2025
+Finished: qe_vsi4h_0.in at Thu Dec 25 11:17:52 JST 2025
+------------------------------------------------------
+Running calculation for: qe_vsi4h_1.in
+Start time: Thu Dec 25 11:17:52 JST 2025
+Finished: qe_vsi4h_1.in at Thu Dec 25 14:36:24 JST 2025
+------------------------------------------------------
+All calculations finished.

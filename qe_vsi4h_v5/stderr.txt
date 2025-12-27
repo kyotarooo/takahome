@@ -1,0 +1,26 @@
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+libc.so.6          0000100B0B845330  Unknown               Unknown  Unknown
+libiomp5.so        0000100B0BC83F35  Unknown               Unknown  Unknown
+libiomp5.so        0000100B0BC85ECF  Unknown               Unknown  Unknown
+libiomp5.so        0000100B0BCD52CD  Unknown               Unknown  Unknown
+libiomp5.so        0000100B0BCD46CA  Unknown               Unknown  Unknown
+libiomp5.so        0000100B0BC88D42  __kmpc_fork_call      Unknown  Unknown
+libmkl_intel_thre  0000100B129D51BF  mkl_blas_zgemm_om     Unknown  Unknown
+libmkl_intel_thre  0000100B129A656B  mkl_blas_zgemm        Unknown  Unknown
+libmkl_intel_lp64  0000100B15E9240A  zgemm                 Unknown  Unknown
+pw.x               00000000005AEBA4  s_psi__IP_s_psi_k         294  s_psi.f90
+pw.x               00000000005ADE5C  s_psi__                   169  s_psi.f90
+pw.x               00000000005AD999  s_psi_                     66  s_psi.f90
+pw.x               000000000088D63E  cegterg_                  196  cegterg.f90
+pw.x               00000000006A9923  diag_bands_IP_dia         850  c_bands.f90
+pw.x               00000000006A88E9  diag_bands_               300  c_bands.f90
+pw.x               00000000006A6FF4  c_bands_                  129  c_bands.f90
+pw.x               000000000040EC18  electrons_scf_            689  electrons.f90
+pw.x               000000000040BCB3  electrons_                182  electrons.f90
+pw.x               00000000005ABDE2  run_pwscf_                189  run_pwscf.f90
+pw.x               0000000000408F13  MAIN__                     85  pwscf.f90
+pw.x               0000000000408D7D  Unknown               Unknown  Unknown
+libc.so.6          0000100B0B82A1CA  Unknown               Unknown  Unknown
+libc.so.6          0000100B0B82A28B  __libc_start_main     Unknown  Unknown
+pw.x               0000000000408C95  Unknown               Unknown  Unknown

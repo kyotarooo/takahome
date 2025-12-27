@@ -1,0 +1,17 @@
+Job started on AmdMi01 at Mon Dec 15 14:55:50 JST 2025
+Current directory: /home/kyou/qe_vsi4h
+Using 24 cores.
+------------------------------------------------------
+Running calculation for: qe_vsi4h_0.in
+Start time: Mon Dec 15 14:55:50 JST 2025
+Finished: qe_vsi4h_0.in at Mon Dec 15 15:04:11 JST 2025
+------------------------------------------------------
+Running calculation for: qe_vsi4h_1.in
+Start time: Mon Dec 15 15:04:11 JST 2025
+Finished: qe_vsi4h_1.in at Mon Dec 15 15:38:26 JST 2025
+------------------------------------------------------
+Running calculation for: qe_vsi4h_2.in
+Start time: Mon Dec 15 15:38:26 JST 2025
+Finished: qe_vsi4h_2.in at Mon Dec 15 22:43:24 JST 2025
+------------------------------------------------------
+All calculations finished.
