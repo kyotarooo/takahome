@@ -1,0 +1,20 @@
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+libc.so.6          000009B1DFA45330  Unknown               Unknown  Unknown
+libiomp5.so        000009B1DFE83F2E  Unknown               Unknown  Unknown
+libiomp5.so        000009B1DFE85ECF  Unknown               Unknown  Unknown
+libiomp5.so        000009B1DFED52CD  Unknown               Unknown  Unknown
+libiomp5.so        000009B1DFED46CA  Unknown               Unknown  Unknown
+libiomp5.so        000009B1DFE88D42  __kmpc_fork_call      Unknown  Unknown
+pw.x               0000000000522EDD  paw_onecenter_mp_        1409  paw_onecenter.f90
+pw.x               000000000051C828  paw_onecenter_mp_         880  paw_onecenter.f90
+pw.x               0000000000515647  paw_onecenter_mp_         619  paw_onecenter.f90
+pw.x               0000000000511B16  paw_onecenter_mp_         199  paw_onecenter.f90
+pw.x               000000000063148F  extrapolation_mp_         595  update_pot.f90
+pw.x               000000000063294A  extrapolation_mp_         365  update_pot.f90
+pw.x               00000000005AC0D6  run_pwscf_                320  run_pwscf.f90
+pw.x               0000000000408F13  MAIN__                     85  pwscf.f90
+pw.x               0000000000408D7D  Unknown               Unknown  Unknown
+libc.so.6          000009B1DFA2A1CA  Unknown               Unknown  Unknown
+libc.so.6          000009B1DFA2A28B  __libc_start_main     Unknown  Unknown
+pw.x               0000000000408C95  Unknown               Unknown  Unknown

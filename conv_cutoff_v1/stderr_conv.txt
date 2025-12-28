@@ -1,0 +1,14 @@
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+libc.so.6          000008B313E45330  Unknown               Unknown  Unknown
+pw.x               0000000000D339FC  qvan2_                    149  qvan2.f90
+pw.x               000000000069DE22  dfunct_mp_newq_ac         240  newd_acc.f90
+pw.x               000000000069A817  dfunct_mp_newd_us         333  newd_acc.f90
+pw.x               0000000000415352  electrons_scf_           1045  electrons.f90
+pw.x               000000000040BCB3  electrons_                182  electrons.f90
+pw.x               00000000005ABDE2  run_pwscf_                189  run_pwscf.f90
+pw.x               0000000000408F13  MAIN__                     85  pwscf.f90
+pw.x               0000000000408D7D  Unknown               Unknown  Unknown
+libc.so.6          000008B313E2A1CA  Unknown               Unknown  Unknown
+libc.so.6          000008B313E2A28B  __libc_start_main     Unknown  Unknown
+pw.x               0000000000408C95  Unknown               Unknown  Unknown

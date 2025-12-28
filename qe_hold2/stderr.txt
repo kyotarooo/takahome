@@ -1,0 +1,15 @@
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+libc.so.6          00000C2559845330  Unknown               Unknown  Unknown
+pw.x               0000000000522844  paw_onecenter_mp_         987  paw_onecenter.f90
+pw.x               000000000051C828  paw_onecenter_mp_         880  paw_onecenter.f90
+pw.x               0000000000515647  paw_onecenter_mp_         619  paw_onecenter.f90
+pw.x               0000000000511B16  paw_onecenter_mp_         199  paw_onecenter.f90
+pw.x               0000000000555800  potinit_                  290  potinit.f90
+pw.x               00000000004A8441  init_run_                 173  init_run.f90
+pw.x               00000000005ABD5C  run_pwscf_                160  run_pwscf.f90
+pw.x               0000000000408F13  MAIN__                     85  pwscf.f90
+pw.x               0000000000408D7D  Unknown               Unknown  Unknown
+libc.so.6          00000C255982A1CA  Unknown               Unknown  Unknown
+libc.so.6          00000C255982A28B  __libc_start_main     Unknown  Unknown
+pw.x               0000000000408C95  Unknown               Unknown  Unknown

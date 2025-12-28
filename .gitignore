@@ -40,6 +40,7 @@ log.*
 *.paw*
 *.xml
 pwscf.save/
+*.dat
 
 # ===== Temporary / output =====
 tmp/

@@ -1,0 +1,6 @@
+Job started on AmdRo01 at Sat Dec 27 18:12:34 JST 2025
+Current directory: /home/kyou/code/qe_hold2
+Using 64 cores.
+------------------------------------------------------
+Running calculation for: qe_vsi4h_0.in
+Start time: Sat Dec 27 18:12:34 JST 2025
